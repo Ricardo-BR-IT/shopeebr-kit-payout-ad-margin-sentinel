@@ -1,0 +1,30 @@
+{
+  "slug": "shopeebr-kit-payout-ad-margin-sentinel",
+  "name": "ShopeeBR Kit Payout & Ad Margin Sentinel",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Brazilian Financial & Inventory Reconciliation",
+  "pitch_summary": "Automates Brazilian Shopee financial reconciliation by factoring in 14% commission, 6% Free Shipping fee, R$ 4,00 fixed item tax, accurate kit component inventory deduction, and real-time ROAS breakeven thresholds directly from Open API v2 webhooks.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_kit_inventory_deduction",
+    "calculate_breakeven_roas_net",
+    "reconcile_escrow_payout"
+  ],
+  "sample_payload": {
+    "partner_id": 2005432,
+    "shop_id": 987654321,
+    "item_sku": "KIT-BELEZA-04",
+    "gross_selling_price_brl": 159.9,
+    "frete_gratis_programa": true,
+    "fixed_tax_per_item_brl": 4.0,
+    "ad_spend_brl": 32.5,
+    "units_sold": 1
+  },
+  "scopes": [
+    "seller.shop_info",
+    "seller.product",
+    "seller.order",
+    "seller.finance"
+  ],
+  "payment_url": "https://buy.stripe.com/dRm00l681f4C4y07k79N30C"
+}
